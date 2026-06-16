@@ -68,7 +68,7 @@ export default function StatusDropdown({ shipment }) {
   }
 
   return (
-    <div className="relative" ref={dropdownRef}>
+    <div className={`relative ${isOpen ? "z-30" : ""}`} ref={dropdownRef}>
       <button
         onClick={() => setIsOpen(!isOpen)}
         disabled={isUpdating}

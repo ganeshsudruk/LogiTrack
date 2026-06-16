@@ -24,6 +24,12 @@ export default function Modal({
 }) {
   const modalRef = useRef(null);
   const previousFocusRef = useRef(null);
+  const onCloseRef = useRef(onClose);
+
+  // Keep onCloseRef current when onClose changes
+  useEffect(() => {
+    onCloseRef.current = onClose;
+  }, [onClose]);
 
   // Handle ESC key and focus management
   useEffect(() => {
@@ -39,7 +45,7 @@ export default function Modal({
 
     function handleKeyDown(e) {
       if (e.key === "Escape") {
-        onClose();
+        onCloseRef.current();
       }
 
       // Focus trap: cycle focus within modal
@@ -70,7 +76,7 @@ export default function Modal({
       // Restore focus to the previous element
       previousFocusRef.current?.focus();
     };
-  }, [isOpen, onClose]);
+  }, [isOpen]);
 
   if (!isOpen) return null;
 

@@ -119,8 +119,11 @@ export default function ShipmentTable({ shipments, loading, onCreateNew }) {
             {shipments.map((shipment, index) => (
               <tr
                 key={shipment.id}
-                className="border-b border-border/50 hover:bg-surface-200/50 transition-colors duration-150 animate-fade-in"
-                style={{ animationDelay: `${index * 30}ms` }}
+                className="relative border-b border-border/50 hover:bg-surface-200/50 transition-colors duration-150 animate-fade-in"
+                style={{
+                  animationDelay: `${index * 30}ms`,
+                  zIndex: shipments.length - index,
+                }}
               >
                 {/* Tracking ID */}
                 <td className="px-4 py-4">

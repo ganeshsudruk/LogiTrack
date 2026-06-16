@@ -111,7 +111,7 @@ export async function createShipment(data, dispatcherEmail) {
 
   // Log the creation activity
   await logActivity({
-    message: `Shipment #${trackingId} created`,
+    message: `Shipment #${trackingId} created by ${dispatcherEmail}`,
     dispatcherEmail,
     shipmentId: trackingId,
     action: "created",
@@ -143,7 +143,7 @@ export async function updateShipmentStatus(
 
   // Log the status change activity
   await logActivity({
-    message: `Shipment #${trackingId} updated to '${newStatus}'`,
+    message: `Shipment #${trackingId} updated to '${newStatus}' by ${dispatcherEmail}`,
     dispatcherEmail,
     shipmentId: trackingId,
     action: "status_changed",

@@ -9,6 +9,7 @@
 
 import { useState, useEffect, useMemo } from "react";
 import { subscribeToShipments } from "@/lib/shipments";
+import Link from "next/link";
 import StatsCards from "@/components/dashboard/StatsCards";
 import ShipmentFilters from "@/components/dashboard/ShipmentFilters";
 import ShipmentTable from "@/components/dashboard/ShipmentTable";
@@ -120,12 +121,12 @@ export default function DashboardPage() {
               <h2 className="text-sm font-semibold text-text-primary">
                 Recent Activity
               </h2>
-              <a
+              <Link
                 href="/dashboard/activity"
                 className="text-xs text-primary-400 hover:text-primary-300 transition-colors"
               >
                 View All →
-              </a>
+              </Link>
             </div>
             <div className="p-3 max-h-[500px] overflow-y-auto">
               <ActivityFeed compact />
