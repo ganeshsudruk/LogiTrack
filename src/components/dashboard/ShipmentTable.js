@@ -88,7 +88,7 @@ export default function ShipmentTable({ shipments, loading, onCreateNew }) {
 
   return (
     <div className="glass-light rounded-2xl overflow-hidden">
-      <div className="overflow-x-auto">
+      <div className="overflow-x-auto min-h-[260px]">
         <table className="w-full" aria-label="Shipments table" id="shipments-table">
           <thead>
             <tr className="border-b border-border bg-surface-200/50">
