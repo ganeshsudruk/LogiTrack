@@ -70,11 +70,10 @@ export default function ShipmentFilters({
             onClick={() => onFilterChange(filter)}
             role="tab"
             aria-selected={activeFilter === filter}
-            className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-all duration-200 ${
-              activeFilter === filter
+            className={`rounded-full px-3.5 py-1.5 text-xs font-medium transition-all duration-200 ${activeFilter === filter
                 ? FILTER_COLORS[filter]
                 : FILTER_INACTIVE
-            }`}
+              }`}
           >
             {filter}
           </button>

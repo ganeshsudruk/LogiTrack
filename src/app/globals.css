@@ -34,6 +34,8 @@
   --color-status-delivered-bg: rgba(16, 185, 129, 0.12);
   --color-status-delayed: #ef4444;
   --color-status-delayed-bg: rgba(239, 68, 68, 0.12);
+  --color-status-cancelled: #64748b;
+  --color-status-cancelled-bg: rgba(100, 116, 139, 0.12);
 
   /* Surface colors (dark mode) */
   --color-surface-0: #0b0f1a;
